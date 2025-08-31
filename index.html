@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Interactive Web Pages Assignment with JavaScript events, features, and form validation.">
+  <title>Interactive Web Pages Assignment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Interactive Web Page 🚀</h1>
+    <p>Event handling, interactive features, and form validation in action.</p>
+  </header>
+
+  <main>
+    <!-- Part 1: Event Handling -->
+    <section id="events">
+      <h2>Part 1: Event Handling</h2>
+      <button id="click-btn">Click Me</button>
+      <p id="click-msg"></p>
+
+      <input type="text" id="keyup-input" placeholder="Type something...">
+      <p id="keyup-msg"></p>
+    </section>
+
+    <!-- Part 2: Interactive Features -->
+    <section id="features">
+      <h2>Part 2: Interactive Features</h2>
+
+      <!-- Light/Dark Mode -->
+      <button id="toggle-theme">Toggle Dark Mode</button>
+
+      <!-- Counter -->
+      <div class="counter">
+        <button id="decrement">-</button>
+        <span id="count">0</span>
+        <button id="increment">+</button>
+      </div>
+
+      <!-- Collapsible FAQ -->
+      <div class="faq">
+        <h3 class="faq-question">What is JavaScript? <span>+</span></h3>
+        <p class="faq-answer hidden">JavaScript is a programming language that makes web pages interactive.</p>
+      </div>
+    </section>
+
+    <!-- Part 3: Form Validation -->
+    <section id="form-section">
+      <h2>Part 3: Form Validation</h2>
+      <form id="signup-form">
+        <label for="name">Name:</label>
+        <input type="text" id="name" required>
+        <small class="error" id="name-error"></small>
+
+        <label for="email">Email:</label>
+        <input type="text" id="email" required>
+        <small class="error" id="email-error"></small>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" required>
+        <small class="error" id="password-error"></small>
+
+        <button type="submit">Sign Up</button>
+      </form>
+      <p id="form-success" class="success hidden">Form submitted successfully! 🎉</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Interactive Web Assignment</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
